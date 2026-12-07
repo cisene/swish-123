@@ -7915,6 +7915,15 @@ entries:
   - innebandyklubb
   web: https://www.svenskalag.se/onyxinnebandy
 
+- entry: 1230334243
+  orgName: Insamlingsstiftelsen Regnbågsfonden
+  orgNumber: 802478-1141
+  comment: null
+  categories:
+  - donation
+  - godkänd gåvomottagare
+  web: https://www.regnbagsfonden.org/
+
 - entry: 1230334268
   orgName: Strängnäs Domkyrkoförsamling med Aspö
   orgNumber: 252002-7117
@@ -27886,7 +27895,7 @@ entries:
 - entry: 1231154350
   orgName: Norrtälje IK
   orgNumber: 814400-5454
-  comment: J18
+  comment: U20
   categories:
   - idrottsförening
   - ishockeyklubb
@@ -28847,6 +28856,15 @@ entries:
   - konstförening
   - konstgalleri
   web: https://gallerikvis.se/
+
+- entry: 1231202969
+  orgName: Alexandra Bylund
+  orgNumber: 559051-1902
+  comment: null
+  categories:
+  - coaching
+  - podcast
+  web: https://www.alexandrabylund.se/
 
 - entry: 1231203108
   orgName: Helsingborgs Brassband
@@ -30227,6 +30245,14 @@ entries:
   categories:
   - stiftelse
   web: http://brandhjartan.se/
+
+- entry: 1231245133
+  orgName: Örgryte Östra Stå
+  orgNumber: 802544-1471
+  comment: null
+  categories:
+  - supporterklubb
+  web: https://oisfotboll.se/supporter/
 
 - entry: 1231247584
   orgName: S:t Johannes Syrisk Ortodoxa Kyrka
@@ -33632,7 +33658,7 @@ entries:
 - entry: 1231396233
   orgName: Hargs BK
   orgNumber: 819000-0623
-  comment: F 16/17
+  comment: F16/17
   categories:
   - fotbollsklubb
   - idrottsförening
@@ -41807,6 +41833,14 @@ entries:
   - religion
   web: http://www.hagakyrkan.nu/
 
+- entry: 1231734052
+  orgName: Falköpings Pastorat
+  orgNumber: 252003-9179
+  comment: Julmatskasse
+  categories:
+  - religion
+  web: https://www.svenskakyrkan.se/falkoping
+
 - entry: 1231734854
   orgName: Stiftelsen Fragile Hope
   orgNumber: 802482-8256
@@ -45373,6 +45407,17 @@ entries:
   - hembygdsförening
   - kulturminnesförening
   web: https://www.hembygd.se/lands-kulturminnesf-rening
+
+- entry: 1231894096
+  orgName: Johnnys Ukrainahjälp
+  orgNumber: 8025550206
+  comment: null
+  categories:
+  - donation
+  - hjälporganisation
+  - humanitär hjälpverksamhet
+  - ukraina
+  web: https://www.facebook.com/p/Johnnys-Ukrainahj%C3%A4lp-61589794918607/
 
 - entry: 1231895002
   orgName: Hemlingby LK
@@ -60918,6 +60963,15 @@ entries:
   - karateklubb
   web: https://halmstadskarateklubb.com/
 
+- entry: 1232577369
+  orgName: Tjänstemannakåren / Opinionskåren
+  orgNumber: 802533-7232
+  comment: null
+  categories:
+  - donation
+  - intresseförening
+  web: https://www.tjanstemannakaren.se/
+
 - entry: 1232578763
   orgName: Team Rynkeby
   orgNumber: 802533-3421
@@ -69669,6 +69723,15 @@ entries:
   - konståkningsklubb
   web: https://www.vallentunakk.se/
 
+- entry: 1232910727
+  orgName: Cure FA Children
+  orgNumber: 802551-2255
+  comment: Friedreich’s Ataxia
+  categories:
+  - donation
+  - patientförening
+  web: https://curefachildren.com/
+
 - entry: 1232912145
   orgName: Hultsfred Vimmerby Kvinnojour
   orgNumber: 833200-6009
@@ -70163,6 +70226,14 @@ entries:
   - båtsällskap
   - motorbåtsklubb
   web: https://www.värnamomotorbåtsklubb.se/
+
+- entry: 1232942183
+  orgName: Enskilda Gymnasiets Vänförening
+  orgNumber: 802522-0610
+  comment: null
+  categories:
+  - vänförening
+  web: https://enskildagymnasiet.se/om-skolan/#v%C3%A4nf%C3%B6rening
 
 - entry: 1232942308
   orgName: Team Rynkeby
@@ -75093,7 +75164,7 @@ entries:
 - entry: 1233145703
   orgName: Syrisk Ortodoxa Kyrkans Församling
   orgNumber: 815600-5152
-  comment: null
+  comment: Julkassen
   categories:
   - religion
   web: https://www.facebook.com/stafremskyrka/
@@ -79506,6 +79577,15 @@ entries:
   - intresseförening
   - opinionsbildning
   web: https://klimatriksdagen.se/
+
+- entry: 1233363496
+  orgName: Sweet Sweat UF / Matmäklarna Delikatesser AB
+  orgNumber: 556894-5256
+  comment: null
+  categories:
+  - försäljning
+  - ungaföretagare
+  web: https://sweetsweat.webnode.se/
 
 - entry: 1233363769
   orgName: Västerås Pastorat
@@ -118286,10 +118366,12 @@ entries:
 - entry: 1235117106
   orgName: Handbollsakademin i Sverige
   orgNumber: 802427-5490
-  comment: null
+  comment: ”Krister Bromans minnesfond”
   categories:
+  - donation
   - handboll
   - intresseförening
+  - minnesfond
   - utbildning
   web: https://handbollsakademin.se/
 
@@ -120583,6 +120665,15 @@ entries:
   - skidlöparklubb
   web: https://www.svenskalag.se/ifhagenskidklubb
 
+- entry: 1235200571
+  orgName: Mazzo / Flower Concept Sweden AB
+  orgNumber: 559118-6720
+  comment: null
+  categories:
+  - blomarrangemang
+  - florist
+  web: https://mazzo.se/
+
 - entry: 1235200720
   orgName: Sävars Idrottsklubb
   orgNumber: 894000-8181
@@ -121499,6 +121590,15 @@ entries:
   categories:
   - intresseförening
   web: https://isaac-sverige.se/
+
+- entry: 1235247044
+  orgName: HC Dalen
+  orgNumber: 826000-7086
+  comment: null
+  categories:
+  - idrottsförening
+  - ishockeyklubb
+  web: https://www.hockeyettan.se/hc-dalen/
 
 - entry: 1235249776
   orgName: Örebro Läns Grafikgrupp, ÖLG
@@ -135958,6 +136058,15 @@ entries:
   - idrottsförening
   web: https://www.svenskalag.se/waif
 
+- entry: 1235814058
+  orgName: Tigray Relief Sweden, TRS
+  orgNumber: 802534-5060
+  comment: null
+  categories:
+  - donation
+  - hjälporganisation
+  web: https://www.tigrayrelief.se/
+
 - entry: 1235814918
   orgName: IFK Nyköping
   orgNumber: 819000-0672
@@ -137826,6 +137935,15 @@ entries:
   categories:
   - idrottsförening
   web: https://www.tvaakersif.se/
+
+- entry: 1235901707
+  orgName: Swedwatch
+  orgNumber: 802415-4737
+  comment: null
+  categories:
+  - donation
+  - intresseförening
+  web: https://swedwatch.org/
 
 - entry: 1235902986
   orgName: Franzéns Charkuterier / Kristofer Franzén
@@ -141749,6 +141867,7 @@ entries:
   orgNumber: 853301-0321
   comment: null
   categories:
+  - skyttegille
   - skytteklubb
   - sportskytteklubb
   web: https://www.svenskalag.se/harestadsskyttegille
@@ -165909,6 +166028,7 @@ entries:
   comment: null
   categories:
   - donation
+  - hjälporganisation
   - insamlingskontroll
   web: https://www.nygemenskap.org/
 

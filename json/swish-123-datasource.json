@@ -2,7 +2,7 @@
   "#meta": {
     "title": "Swish 123 Nummer",
     "author": "Christopher Isene <christopher.isene@gmail.com>",
-    "date": "2026-11-08-rev-151729",
+    "date": "2026-12-07-rev-203434",
     "source": "https://github.com/cisene/swish-123/json/swish-123-datasource.json"
   },
   "data": [
@@ -9690,6 +9690,17 @@
         "innebandyklubb"
       ],
       "web": "https://www.svenskalag.se/onyxinnebandy"
+    },
+    {
+      "entry": 1230334243,
+      "orgName": "Insamlingsstiftelsen Regnb\u00e5gsfonden",
+      "orgNumber": "802478-1141",
+      "comment": null,
+      "categories": [
+        "donation",
+        "godk\u00e4nd g\u00e5vomottagare"
+      ],
+      "web": "https://www.regnbagsfonden.org/"
     },
     {
       "entry": 1230334268,
@@ -34111,7 +34122,7 @@
       "entry": 1231154350,
       "orgName": "Norrt\u00e4lje IK",
       "orgNumber": "814400-5454",
-      "comment": "J18",
+      "comment": "U20",
       "categories": [
         "idrottsf\u00f6rening",
         "ishockeyklubb"
@@ -35281,6 +35292,17 @@
         "konstgalleri"
       ],
       "web": "https://gallerikvis.se/"
+    },
+    {
+      "entry": 1231202969,
+      "orgName": "Alexandra Bylund",
+      "orgNumber": "559051-1902",
+      "comment": null,
+      "categories": [
+        "coaching",
+        "podcast"
+      ],
+      "web": "https://www.alexandrabylund.se/"
     },
     {
       "entry": 1231203108,
@@ -36967,6 +36989,16 @@
         "stiftelse"
       ],
       "web": "http://brandhjartan.se/"
+    },
+    {
+      "entry": 1231245133,
+      "orgName": "\u00d6rgryte \u00d6stra St\u00e5",
+      "orgNumber": "802544-1471",
+      "comment": null,
+      "categories": [
+        "supporterklubb"
+      ],
+      "web": "https://oisfotboll.se/supporter/"
     },
     {
       "entry": 1231247584,
@@ -41137,7 +41169,7 @@
       "entry": 1231396233,
       "orgName": "Hargs BK",
       "orgNumber": "819000-0623",
-      "comment": "F 16/17",
+      "comment": "F16/17",
       "categories": [
         "fotbollsklubb",
         "idrottsf\u00f6rening"
@@ -51148,6 +51180,16 @@
       "web": "http://www.hagakyrkan.nu/"
     },
     {
+      "entry": 1231734052,
+      "orgName": "Falk\u00f6pings Pastorat",
+      "orgNumber": "252003-9179",
+      "comment": "Julmatskasse",
+      "categories": [
+        "religion"
+      ],
+      "web": "https://www.svenskakyrkan.se/falkoping"
+    },
+    {
       "entry": 1231734854,
       "orgName": "Stiftelsen Fragile Hope",
       "orgNumber": "802482-8256",
@@ -55499,6 +55541,19 @@
         "kulturminnesf\u00f6rening"
       ],
       "web": "https://www.hembygd.se/lands-kulturminnesf-rening"
+    },
+    {
+      "entry": 1231894096,
+      "orgName": "Johnnys Ukrainahj\u00e4lp",
+      "orgNumber": 8025550206,
+      "comment": null,
+      "categories": [
+        "donation",
+        "hj\u00e4lporganisation",
+        "humanit\u00e4r hj\u00e4lpverksamhet",
+        "ukraina"
+      ],
+      "web": "https://www.facebook.com/p/Johnnys-Ukrainahj%C3%A4lp-61589794918607/"
     },
     {
       "entry": 1231895002,
@@ -74497,6 +74552,17 @@
       "web": "https://halmstadskarateklubb.com/"
     },
     {
+      "entry": 1232577369,
+      "orgName": "Tj\u00e4nstemannak\u00e5ren / Opinionsk\u00e5ren",
+      "orgNumber": "802533-7232",
+      "comment": null,
+      "categories": [
+        "donation",
+        "intressef\u00f6rening"
+      ],
+      "web": "https://www.tjanstemannakaren.se/"
+    },
+    {
       "entry": 1232578763,
       "orgName": "Team Rynkeby",
       "orgNumber": "802533-3421",
@@ -85186,6 +85252,17 @@
       "web": "https://www.vallentunakk.se/"
     },
     {
+      "entry": 1232910727,
+      "orgName": "Cure FA Children",
+      "orgNumber": "802551-2255",
+      "comment": "Friedreich\u2019s Ataxia",
+      "categories": [
+        "donation",
+        "patientf\u00f6rening"
+      ],
+      "web": "https://curefachildren.com/"
+    },
+    {
       "entry": 1232912145,
       "orgName": "Hultsfred Vimmerby Kvinnojour",
       "orgNumber": "833200-6009",
@@ -85791,6 +85868,16 @@
         "motorb\u00e5tsklubb"
       ],
       "web": "https://www.v\u00e4rnamomotorb\u00e5tsklubb.se/"
+    },
+    {
+      "entry": 1232942183,
+      "orgName": "Enskilda Gymnasiets V\u00e4nf\u00f6rening",
+      "orgNumber": "802522-0610",
+      "comment": null,
+      "categories": [
+        "v\u00e4nf\u00f6rening"
+      ],
+      "web": "https://enskildagymnasiet.se/om-skolan/#v%C3%A4nf%C3%B6rening"
     },
     {
       "entry": 1232942308,
@@ -91808,7 +91895,7 @@
       "entry": 1233145703,
       "orgName": "Syrisk Ortodoxa Kyrkans F\u00f6rsamling",
       "orgNumber": "815600-5152",
-      "comment": null,
+      "comment": "Julkassen",
       "categories": [
         "religion"
       ],
@@ -97206,6 +97293,17 @@
         "opinionsbildning"
       ],
       "web": "https://klimatriksdagen.se/"
+    },
+    {
+      "entry": 1233363496,
+      "orgName": "Sweet Sweat UF / Matm\u00e4klarna Delikatesser AB",
+      "orgNumber": "556894-5256",
+      "comment": null,
+      "categories": [
+        "f\u00f6rs\u00e4ljning",
+        "ungaf\u00f6retagare"
+      ],
+      "web": "https://sweetsweat.webnode.se/"
     },
     {
       "entry": 1233363769,
@@ -144589,10 +144687,12 @@
       "entry": 1235117106,
       "orgName": "Handbollsakademin i Sverige",
       "orgNumber": "802427-5490",
-      "comment": null,
+      "comment": "\u201dKrister Bromans minnesfond\u201d",
       "categories": [
+        "donation",
         "handboll",
         "intressef\u00f6rening",
+        "minnesfond",
         "utbildning"
       ],
       "web": "https://handbollsakademin.se/"
@@ -147408,6 +147508,17 @@
       "web": "https://www.svenskalag.se/ifhagenskidklubb"
     },
     {
+      "entry": 1235200571,
+      "orgName": "Mazzo / Flower Concept Sweden AB",
+      "orgNumber": "559118-6720",
+      "comment": null,
+      "categories": [
+        "blomarrangemang",
+        "florist"
+      ],
+      "web": "https://mazzo.se/"
+    },
+    {
       "entry": 1235200720,
       "orgName": "S\u00e4vars Idrottsklubb",
       "orgNumber": "894000-8181",
@@ -148521,6 +148632,17 @@
         "intressef\u00f6rening"
       ],
       "web": "https://isaac-sverige.se/"
+    },
+    {
+      "entry": 1235247044,
+      "orgName": "HC Dalen",
+      "orgNumber": "826000-7086",
+      "comment": null,
+      "categories": [
+        "idrottsf\u00f6rening",
+        "ishockeyklubb"
+      ],
+      "web": "https://www.hockeyettan.se/hc-dalen/"
     },
     {
       "entry": 1235249776,
@@ -166169,6 +166291,17 @@
       "web": "https://www.svenskalag.se/waif"
     },
     {
+      "entry": 1235814058,
+      "orgName": "Tigray Relief Sweden, TRS",
+      "orgNumber": "802534-5060",
+      "comment": null,
+      "categories": [
+        "donation",
+        "hj\u00e4lporganisation"
+      ],
+      "web": "https://www.tigrayrelief.se/"
+    },
+    {
       "entry": 1235814918,
       "orgName": "IFK Nyk\u00f6ping",
       "orgNumber": "819000-0672",
@@ -168452,6 +168585,17 @@
         "idrottsf\u00f6rening"
       ],
       "web": "https://www.tvaakersif.se/"
+    },
+    {
+      "entry": 1235901707,
+      "orgName": "Swedwatch",
+      "orgNumber": "802415-4737",
+      "comment": null,
+      "categories": [
+        "donation",
+        "intressef\u00f6rening"
+      ],
+      "web": "https://swedwatch.org/"
     },
     {
       "entry": 1235902986,
@@ -173252,6 +173396,7 @@
       "orgNumber": "853301-0321",
       "comment": null,
       "categories": [
+        "skyttegille",
         "skytteklubb",
         "sportskytteklubb"
       ],
@@ -202762,6 +202907,7 @@
       "comment": null,
       "categories": [
         "donation",
+        "hj\u00e4lporganisation",
         "insamlingskontroll"
       ],
       "web": "https://www.nygemenskap.org/"

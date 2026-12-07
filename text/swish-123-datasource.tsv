@@ -1,7 +1,7 @@
 #
 # Title: Swish 123 Nummer
 # Author: Christopher Isene <christopher.isene@gmail.com>
-# Date: 2026-11-08-rev-151751
+# Date: 2026-12-07-rev-203455
 # Source: https://github.com/cisene/swish-123/text/swish-123-datasource.tsv
 #
 # Legend: Swish-nummer, OrgNr, OrgNamn, Länk, Kategorier, Kommentar
@@ -892,6 +892,7 @@ entry	orgNumber	orgName	web	categories	comment
 1230333591	924000-6768	Stall Nyckelby	https://www.stallnyckelby.se/	ridklubb,ridskola	
 1230333781	826000-0354	Bottnaryds Alliansförsamling	https://bottnarydallians.se/	religion	
 1230333971	819001-3154	Onyx Innebandy	https://www.svenskalag.se/onyxinnebandy	idrottsförening,innebandyklubb	F 13/14 Oxelösund
+1230334243	802478-1141	Insamlingsstiftelsen Regnbågsfonden	https://www.regnbagsfonden.org/	donation,godkänd gåvomottagare	
 1230334268	252002-7117	Strängnäs Domkyrkoförsamling med Aspö	https://www.svenskakyrkan.se/strangnas	religion	Kyrkans prydande
 1230334276	875000-0310	Filadelfiakyrkan Örebro	https://www.filadelfiaorebro.se/	religion	
 1230334292	252000-5501	Månsarps Församling	https://www.svenskakyrkan.se/mansarp	religion	ACT
@@ -3116,7 +3117,7 @@ entry	orgNumber	orgName	web	categories	comment
 1231153816	252002-7109	Hols Församling	https://www.svenskakyrkan.se/vargarda	religion	Kollekt
 1231154012	556742-7314	Körkortscenter i Nyköping AB	https://korkortscenter.nu/	trafikskola,utbildning	
 1231154178	843000-6323	Djurskydddet Helsingborg	https://www.djurskyddet.se/helsingborg/	djurskydd	
-1231154350	814400-5454	Norrtälje IK	https://www.svenskalag.se/nik	idrottsförening,ishockeyklubb	J18
+1231154350	814400-5454	Norrtälje IK	https://www.svenskalag.se/nik	idrottsförening,ishockeyklubb	U20
 1231154624	802516-4370	Inner Wheel Club Simrishamn	https://www.innerwheel.se/	innerwheel,kvinnligt nätverk	
 1231154764	802442-2332	Östergötlands Fjordhästförening	https://www.ostergotlandsfjord.eu/	fjordhäst,hästsport,ridklubb,ridsport	
 1231154822	818000-0724	Eskilstuna Konstförening	https://eskilstuna.konstforeningar.se/	konstförening	
@@ -3221,6 +3222,7 @@ entry	orgNumber	orgName	web	categories	comment
 1231199751	802518-2984	VSK Supporterklubb	https://www.vsk.nu/	supporterklubb	
 1231199975	802514-5767	Riksföreningen Äldres Hälsa	https://aldreshalsa.com/	hälsa,riksförening	
 1231201755	802444-1076	Konstens Vänner i Svedala, KVIS	https://gallerikvis.se/	konstförening,konstgalleri	
+1231202969	559051-1902	Alexandra Bylund	https://www.alexandrabylund.se/	coaching,podcast	
 1231203108	802500-5987	Helsingborgs Brassband	https://hbgbrass.se/	orkester	
 1231203132	556802-4235	Sjösportskolan Swedish Maritime Academy AB	https://www.sjosportskolan.se/	segling,sjösport,utbildning	
 1231203207	864501-8576	Seglora Byalag och Bygdegårdsförening	https://seglora.se/	byalag,bygdegårdsförening	
@@ -3374,6 +3376,7 @@ entry	orgNumber	orgName	web	categories	comment
 1231243740	559058-8363	Good Green / Sport Lodge i Höganäs AB	https://www.goodgreen.se/	restaurant,salladsbar	
 1231243807	802004-9352	KFUM Central	https://kfumcentral.se/	religion,ungdomsverksamhet	
 1231244185	802480-7292	Brandhjärtans Insamlingsstiftelse	http://brandhjartan.se/	stiftelse	
+1231245133	802544-1471	Örgryte Östra Stå	https://oisfotboll.se/supporter/	supporterklubb	
 1231247584	857205-6714	S:t Johannes Syrisk Ortodoxa Kyrka	https://stjohanneskyrka.se/	religion	
 1231247634	762000-0450	Mustadsfors Folketshusförening	https://aminawinkler.wixsite.com/minsida	folketshus,intresseförening	
 1231247683	802455-7731	Skövde Drill	https://www.svenskalag.se/skovdedrill	drillklubb,idrottsförening	
@@ -3756,7 +3759,7 @@ entry	orgNumber	orgName	web	categories	comment
 1231394600	814401-0447	Svenska Turistföreningen	https://www.svenskaturistforeningen.se/engagemang/lokalavdelningar/stf-roslagens-lokalavdelning/	turistförening	Roslagens Lokalavdelning
 1231394949	559186-7675	Köpings Nya Trafikskola AB	https://kopingsnya.se/	trafikskola,utbildning	
 1231395292	802540-4263	Slättens Katthjälp	https://www.slattenskatthjalp.se/	djurskydd,katthem	
-1231396233	819000-0623	Hargs BK	https://www.svenskalag.se/hargsbk	fotbollsklubb,idrottsförening	F 16/17
+1231396233	819000-0623	Hargs BK	https://www.svenskalag.se/hargsbk	fotbollsklubb,idrottsförening	F16/17
 1231396860	822002-8305	SPF Seniorerna Tinnerbäcken Linköping	https://www.spfseniorerna.se/distrikt/ostgotadistriktet/foreningslista/spf-seniorerna-tinnerbacken-linkoping/	pensionärsklubb	
 1231397306	802543-7123	Träningsbubblan IK	https://www.traningsbubblan.nu/	idrottsförening,träning	
 1231397702	898801-0636	Öjebyns IBF	https://www.laget.se/OjebynsIBF/	idrottsförening,innebandyklubb	F08/F09
@@ -4674,6 +4677,7 @@ entry	orgNumber	orgName	web	categories	comment
 1231733823	802448-2302	Lurs sockens bygdeförening	https://bygdegardarna.se/lur/	bygdegårdsförening	
 1231733922	868401-1201	Skara Fotbolls Club	https://www.laget.se/SKARAFC	fotbollsklubb,idrottsförening	
 1231734037	889200-2786	Hagakyrkan Sundsvall / Haga Baptistförsamling	http://www.hagakyrkan.nu/	religion	
+1231734052	252003-9179	Falköpings Pastorat	https://www.svenskakyrkan.se/falkoping	religion	Julmatskasse
 1231734854	802482-8256	Stiftelsen Fragile Hope	https://www.fragilehope.com/pinnevik-under-ytan	intresseförening,vattenvård	Pinnevik
 1231736354	817606-9923	PRO Svartbäcken	https://pro.se/distrikt/distrikt-uppsala-lan/samorganisationer/samorganisation-uppsala/foreningar/svartbacken.html	pensionärsklubb	
 1231736388	802491-5509	Kazuki Shotokan Klubb	https://kazuki.se/	idrottsförening,kampsportsförening,karateklubb	
@@ -5067,6 +5071,7 @@ entry	orgNumber	orgName	web	categories	comment
 1231892249	717902-5726	Västanviks Samfällighetsförening	https://vastanvik.se/	samfällighetsförening	
 1231892355	829000-4210	Älmhults Idrottsförening	https://www.almhultsif.se/	fotbollsklubb,idrottsförening,parasport	
 1231892819	832000-1327	Ölands Kulturminnesförening	https://www.hembygd.se/lands-kulturminnesf-rening	hembygdsförening,kulturminnesförening	
+1231894096	8025550206	Johnnys Ukrainahjälp	https://www.facebook.com/p/Johnnys-Ukrainahj%C3%A4lp-61589794918607/	donation,hjälporganisation,humanitär hjälpverksamhet,ukraina	
 1231895002	885001-1258	Hemlingby LK	https://www.hemlingbylk.se/	friidrottsförening,idrottsförening	
 1231895119	857200-6172	Göteborgs GolfKlubb	https://www.goteborgsgk.org/	golfbana,golfklubb	Insamling "Eric´s Corner"
 1231895317	802437-4491	Society of Gaming Culture, SoGC	https://sogc.nu/	spelförening	
@@ -6793,6 +6798,7 @@ entry	orgNumber	orgName	web	categories	comment
 1232574549	885000-3024	Gävle Brukshundklubb	https://www.gavlebk.se/	brukshundklubb,hundklubb	Mentaltest
 1232576189	559279-6493	Fjällbacka Båt och Bil AB	https://fjallbackabatochbil.se/	bilförsäljning,båtförsäljning	
 1232576601	802459-0963	Halmstad Karate-do Kai	https://halmstadskarateklubb.com/	idrottsförening,kampsportsförening,karateklubb	
+1232577369	802533-7232	Tjänstemannakåren / Opinionskåren	https://www.tjanstemannakaren.se/	donation,intresseförening	
 1232578763	802533-3421	Team Rynkeby	https://www.team-rynkeby.se/	cancerforskning,donation,forskning,hjärnforskning,skolloppet,team rynkeby	Mantorp, Klämmestorpsskolan
 1232578839	802533-7869	Team Rynkeby	https://www.team-rynkeby.se/	cancerforskning,donation,forskning,hjärnforskning,skolloppet,team rynkeby	Stockholm, Engelska Skolan Norr
 1232578870	822003-4824	SPF Seniorerna Ydre Österbymo	https://www.spfseniorerna.se/distrikt/ostgotadistriktet/foreningslista/ydre-osterbymo/	pensionärsklubb	
@@ -7762,6 +7768,7 @@ entry	orgNumber	orgName	web	categories	comment
 1232909828	556227-9942	Investmentbolaget LGAB Sverige AB	https://plaza.se/	tidsskrifter	Prenumeration Gourmet
 1232909851	802416-4355	Landvetter Fotboll	https://www.laget.se/LandvetterFotboll/	fotbollsklubb,idrottsförening	
 1232909976	816000-4076	Vallentuna Konståkningsklubb	https://www.vallentunakk.se/	idrottsförening,konståkningsklubb	
+1232910727	802551-2255	Cure FA Children	https://curefachildren.com/	donation,patientförening	Friedreich’s Ataxia
 1232912145	833200-6009	Hultsfred Vimmerby Kvinnojour	https://www.roks.se/hittaenjour?key=Hultsfred	donation,kvinnojour	
 1232912335	883201-8306	The Twin Club	https://www.thetwinclub.se/	motorcykelklubb,motorsport	
 1232912558	872400-2418	Filipstads Simklubb	https://www.filipstadsk.com/	idrottsförening,simklubb,simsällskap	Simverksamhet Storfors
@@ -7818,6 +7825,7 @@ entry	orgNumber	orgName	web	categories	comment
 1232940567	802601-1786	Långhalmens FVO		fiskeklubb,fiskekort,fiskevård	Fiskekort
 1232940617	559048-0256	Ullstorps Stugor AB	https://www.ullstorp.se/	stuguthyrning	
 1232940658	828001-0607	Värnamo Motorbåtsklubb	https://www.värnamomotorbåtsklubb.se/	båtklubb,båtsällskap,motorbåtsklubb	
+1232942183	802522-0610	Enskilda Gymnasiets Vänförening	https://enskildagymnasiet.se/om-skolan/#v%C3%A4nf%C3%B6rening	vänförening	
 1232942308	802532-8033	Team Rynkeby	https://www.team-rynkeby.se/	cancerforskning,donation,forskning,hjärnforskning,skolloppet,team rynkeby	Skoghall, Mörmoskolan 7-9
 1232942316	717902-3895	Bränntorps Vägförening	https://www.branntorp.se/	samfällighetsförening,vägförening	
 1232943686	885001-4781	Föreningen Stickan / Stiftelsen Stickan	https://www.stickan.se/	mansjour,stiftelse	
@@ -8361,7 +8369,7 @@ entry	orgNumber	orgName	web	categories	comment
 1233145042	802414-9729	PRO Torshälla	https://pro.se/distrikt/sodermanland/kommun/eskilstuna/pro-torshalla	pensionärsklubb	
 1233145265	897300-3380	Kvinnojouren Kiruna	https://www.roks.se/hittaenjour?key=kiruna	donation,kvinnojour	
 1233145273	802443-7702	Maglehems Kulturförening	https://maglekultur.se/	kulturförening	
-1233145703	815600-5152	Syrisk Ortodoxa Kyrkans Församling	https://www.facebook.com/stafremskyrka/	religion	
+1233145703	815600-5152	Syrisk Ortodoxa Kyrkans Församling	https://www.facebook.com/stafremskyrka/	religion	Julkassen
 1233149101	802004-7208	Svenska Vattenskid- och Wakeboardförbundet	https://svwf.se/	idrottsförbund,vattensport	
 1233149408	802505-6444	Tidaholms Pensionärers Bowlingklubb	https://ulfwetterstrand.wixsite.com/tpbk/	bowling,pensionärsklubb	
 1233149499	802516-2051	Örtofta Scoutkår	https://ortofta.scout.se/	scoutkår	
@@ -8854,6 +8862,7 @@ entry	orgNumber	orgName	web	categories	comment
 1233361110	559028-2603	Eventbagaget AB	https://www.bagageloppis.se/	bagageloppis,bakluckeloppis,loppis,loppmarknad	
 1233363272	556551-7603	Hand med Hund AB	https://handmedhund.nu/	hundkurser,kurser,utbildning	
 1233363439	802492-7124	Föreningen Klimatriksdagen	https://klimatriksdagen.se/	intresseförening,opinionsbildning	
+1233363496	556894-5256	Sweet Sweat UF / Matmäklarna Delikatesser AB	https://sweetsweat.webnode.se/	försäljning,ungaföretagare	
 1233363769	252003-0863	Västerås Pastorat	https://www.svenskakyrkan.se/vasteras/viksangskyrkan	religion	Viksängskyrkan, Öppna förskolan
 1233363801	802443-4568	PRO Västre Jär	https://pro.se/distrikt/distrikt-skane/samorganisationer/samorganisation-trelleborg/foreningar/vastre-jar.html	pensionärsklubb	
 1233364221	832400-3931	Torsås Hembygdsförening	https://www.facebook.com/torsashembygdsforening/	hembygdsförening	
@@ -13155,7 +13164,7 @@ entry	orgNumber	orgName	web	categories	comment
 1235116801	883200-5741	Leksands Ridklubb	https://leksandsrk.org/	hästsport,ridklubb	klubbtävling, läger
 1235116819	884401-3329	SPF Seniorerna Mora	https://www.spfseniorerna.se/distrikt/daladistriktet/foreningslista/mora/	pensionärsklubb	
 1235116942	802494-7502	Halmstad Discgolfklubb	https://www.halmstaddiscgolf.se/	discgolfbana,discgolfklubb	
-1235117106	802427-5490	Handbollsakademin i Sverige	https://handbollsakademin.se/	handboll,intresseförening,utbildning	
+1235117106	802427-5490	Handbollsakademin i Sverige	https://handbollsakademin.se/	donation,handboll,intresseförening,minnesfond,utbildning	”Krister Bromans minnesfond”
 1235117288	252003-2976	Essunga Pastorat	https://www.svenskakyrkan.se/essunga	religion	Ungdomsgruppen
 1235117387	802518-7710	Frisk Mat	https://friskmat.se/	förening	
 1235117585	802444-1399	Torrekulla Golfklubb	https://www.torrekullagk.se/	golfklubb	
@@ -13416,6 +13425,7 @@ entry	orgNumber	orgName	web	categories	comment
 1235200167	872000-8286	Klässbols Båtklubb	https://klassbolsbatklubb.se/	båtklubb,båtsällskap	
 1235200407	838200-9887	Hörselskadades Riksförbund	https://hrf.se/kristianstad/	hörselnedsättning,patientförening,riksförbund	Kristianstad
 1235200555	802449-4661	IF Hagen Skidklubb	https://www.svenskalag.se/ifhagenskidklubb	idrottsförening,skidklubb,skidlöparklubb	
+1235200571	559118-6720	Mazzo / Flower Concept Sweden AB	https://mazzo.se/	blomarrangemang,florist	
 1235200720	894000-8181	Sävars Idrottsklubb	https://www.savarik.se/	fotbollsklubb,gymnastikförening,handbollsklubb,innebandyklubb,korpenförening,skidlöparklubb	Gymnastik
 1235200860	556513-1207	Lilla Götafors / Malin Och Simon Färg och Form AB	https://lillagotafors.se/	bröllop,event,fester,konferenser,möten	
 1235200886	817600-4110	Storvreta IK	https://www.laget.se/Storvreta_IK/	bordtennisklubb,cykelklubb,fotbollsklubb,futsalklubb,idrottsförening,skidlöparklubb,skidskytteklubb	
@@ -13515,6 +13525,7 @@ entry	orgNumber	orgName	web	categories	comment
 1235245006	556424-2245	Perikles Nöjes Aktiebolag	https://www.perikles.se/	dansband,musik,orkester	
 1235246459	802457-3274	Svensk förening för sjuksköterskor inom kärlkirurgisk omvårdnad, SSVN	https://swenurse.se/sektionerochnatverk/svenskforeninginomkarlkirurgiskomvardnad.4.17badfa01722c2fa17311f79.html	yrkesförening	
 1235246954	802014-1431	ISAAC Sverige	https://isaac-sverige.se/	intresseförening	
+1235247044	826000-7086	HC Dalen	https://www.hockeyettan.se/hc-dalen/	idrottsförening,ishockeyklubb	
 1235249776	875001-7116	Örebro Läns Grafikgrupp, ÖLG	http://www.grafikgruppen.nu/	konstnärsförening	
 1235250014	818500-9233	Södermanlands spelmansförbund	https://sormlandsspel.se/	intresseförening,musikförening	
 1235250329	813200-3289	Upplands-Bro Ryttarförening	https://upplandsbroryttarforening.se/	hästsport,ridsport,ryttarförening	Ungdomssektionen
@@ -15109,6 +15120,7 @@ entry	orgNumber	orgName	web	categories	comment
 1235812169	889200-0053	Alnö Idrottsförening	https://www.svenskalag.se/alnoif	fotbollsklubb,idrottsförening	F14
 1235812268	802480-7797	IOCA ARMA NOSTRA Insamlingsstiftelse	https://beetroot.co/aid-for-ukraine/	hjälporganisation,humanitär hjälpverksamhet,insamling,ukraina	Aid for Ukraine
 1235813647	838200-4342	Wä Idrottsförening	https://www.svenskalag.se/waif	fotbollsklubb,idrottsförening	P10
+1235814058	802534-5060	Tigray Relief Sweden, TRS	https://www.tigrayrelief.se/	donation,hjälporganisation	
 1235814918	819000-0672	IFK Nyköping	https://www.svenskalag.se/ifknykoping	fotbollsklubb,idrottsförening	P16
 1235815188	882000-7089	Johan-Olov Sällskapet	https://www.johanolovsallskapet.se/	kulturhistoria	
 1235815352	846003-5358	FN-förening	https://www.supportforukraine.org/	hjälporganisation,humanitär hjälpverksamhet,insamling,ukraina	Support For Ukraine / Malmö
@@ -15317,6 +15329,7 @@ entry	orgNumber	orgName	web	categories	comment
 1235900691	817600-1363	Österledskyrkan i Gamla Uppsala	https://osterledskyrkan.se/	religion	
 1235900931	847000-9138	Hammarlövs Byalag	https://www.facebook.com/groups/349902492022413/	byalag	
 1235900949	849600-2562	Tvååkers Idrottsförening	https://www.tvaakersif.se/	idrottsförening	Entré och parkering
+1235901707	802415-4737	Swedwatch	https://swedwatch.org/	donation,intresseförening	
 1235902986	650419-XXXX	Franzéns Charkuterier / Kristofer Franzén	https://franzenscharkuterier.se/	charkuteri,närproducerat,rekoproducerat	
 1235903000	802470-0190	Sigtuna Alpina Klubb	http://sigtunaalpina.se/	alpinklubb,idrottsförening,slalomklubb	
 1235903232	864001-1246	PRO Alingsås	https://pro.se/distrikt/distrikt-norra-alvsborg/samorganisationer/samorganisation-alingsas/foreningar/alingsas.html	pensionärsklubb	
@@ -15755,7 +15768,7 @@ entry	orgNumber	orgName	web	categories	comment
 1236084297	825003-8141	Norrköping Dolphins	https://www.svenskalag.se/dolphins	basketbollklubb,idrottsförening	
 1236084370	202100-3062	Stockholms universitet	https://www.bergianska.se/i-tr%C3%A4dg%C3%A5rd-och-v%C3%A4xthus/victoriahuset	museum	Victoriahuset, Bergianska trädgården
 1236084396	252001-7258	Seglora Församling	https://www.svenskakyrkan.se/kinnarumma	religion	Kollekt
-1236084719	853301-0321	Harestads Skyttegille	https://www.svenskalag.se/harestadsskyttegille	skytteklubb,sportskytteklubb	
+1236084719	853301-0321	Harestads Skyttegille	https://www.svenskalag.se/harestadsskyttegille	skyttegille,skytteklubb,sportskytteklubb	
 1236084842	252003-0319	Borås Pastorat	https://www.svenskakyrkan.se/boras	religion	Diakoni
 1236085120	864000-2476	Ödenäs Idrottsförening	https://www.odenasif.se/	idrottsförening	
 1236085203	802503-0407	ÖIS Handboll	https://www.laget.se/oishandboll/	handbollsklubb,idrottsförening	
@@ -18430,7 +18443,7 @@ entry	orgNumber	orgName	web	categories	comment
 1239005273	802408-7622	Stiftelsen Friends	https://www.friends.se/	donation,insamlingskontroll,stiftelse	
 1239005307	802009-9332	Strokeförbundet	https://www.strokeforbundet.se/	förbund,insamlingskontroll,riksförbund	
 1239005315	802498-9769	Örebro Stadsmission	https://www.orebrostadsmission.se/	godkänd gåvomottagare,insamlingskontroll	
-1239005331	802006-1019	Föreningen Ny Gemenskap	https://www.nygemenskap.org/	donation,insamlingskontroll	
+1239005331	802006-1019	Föreningen Ny Gemenskap	https://www.nygemenskap.org/	donation,hjälporganisation,insamlingskontroll	
 1239005406	802478-3725	Help to Help	https://www.helptohelp.se/	donation,insamlingskontroll,stiftelse,välgörenhet	
 1239005422	802488-8896	Amazon Watch Sverige	https://www.amazonwatch.se/	insamlingskontroll	
 1239005430	802477-0987	Shelterbox Sverige	https://www.shelterboxsweden.org/	godkänd gåvomottagare,insamlingskontroll	
