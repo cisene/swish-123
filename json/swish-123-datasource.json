@@ -2,7 +2,7 @@
   "#meta": {
     "title": "Swish 123 Nummer",
     "author": "Christopher Isene <christopher.isene@gmail.com>",
-    "date": "2026-12-14-rev-214944",
+    "date": "2026-12-14-rev-215416",
     "source": "https://github.com/cisene/swish-123/json/swish-123-datasource.json"
   },
   "data": [
@@ -55577,7 +55577,7 @@
     {
       "entry": 1231894096,
       "orgName": "Johnnys Ukrainahj\u00e4lp",
-      "orgNumber": 8025550206,
+      "orgNumber": "802555-0206",
       "comment": null,
       "categories": [
         "donation",

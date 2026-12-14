@@ -2,7 +2,7 @@
 <!--
 Title: Swish 123 Nummer
 Author: Christopher Isene <christopher.isene@gmail.com>
-Date: 2026-12-14-rev-215015
+Date: 2026-12-14-rev-215446
 Source: https://github.com/cisene/swish-123/xml/swish-123-datasource.xml
 -->
 <root>
@@ -5074,7 +5074,7 @@ Source: https://github.com/cisene/swish-123/xml/swish-123-datasource.xml
     <entry number="1231892249"><organization><number>717902-5726</number><name>Västanviks Samfällighetsförening</name></organization><comment/><categories><category type="samfällighetsförening"/></categories><web>https://vastanvik.se/</web></entry>
     <entry number="1231892355"><organization><number>829000-4210</number><name>Älmhults Idrottsförening</name></organization><comment/><categories><category type="fotbollsklubb"/><category type="idrottsförening"/><category type="parasport"/></categories><web>https://www.almhultsif.se/</web></entry>
     <entry number="1231892819"><organization><number>832000-1327</number><name>Ölands Kulturminnesförening</name></organization><comment/><categories><category type="hembygdsförening"/><category type="kulturminnesförening"/></categories><web>https://www.hembygd.se/lands-kulturminnesf-rening</web></entry>
-    <entry number="1231894096"><organization><number>8025550206</number><name>Johnnys Ukrainahjälp</name></organization><comment/><categories><category type="donation"/><category type="hjälporganisation"/><category type="humanitär hjälpverksamhet"/><category type="ukraina"/></categories><web>https://www.facebook.com/p/Johnnys-Ukrainahj%C3%A4lp-61589794918607/</web></entry>
+    <entry number="1231894096"><organization><number>802555-0206</number><name>Johnnys Ukrainahjälp</name></organization><comment/><categories><category type="donation"/><category type="hjälporganisation"/><category type="humanitär hjälpverksamhet"/><category type="ukraina"/></categories><web>https://www.facebook.com/p/Johnnys-Ukrainahj%C3%A4lp-61589794918607/</web></entry>
     <entry number="1231895002"><organization><number>885001-1258</number><name>Hemlingby LK</name></organization><comment/><categories><category type="friidrottsförening"/><category type="idrottsförening"/></categories><web>https://www.hemlingbylk.se/</web></entry>
     <entry number="1231895119"><organization><number>857200-6172</number><name>Göteborgs GolfKlubb</name></organization><comment>Insamling "Eric´s Corner"</comment><categories><category type="golfbana"/><category type="golfklubb"/></categories><web>https://www.goteborgsgk.org/</web></entry>
     <entry number="1231895317"><organization><number>802437-4491</number><name>Society of Gaming Culture, SoGC</name></organization><comment/><categories><category type="spelförening"/></categories><web>https://sogc.nu/</web></entry>
