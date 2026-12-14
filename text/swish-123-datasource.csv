@@ -1,7 +1,7 @@
 #
 # Title: Swish 123 Nummer
 # Author: Christopher Isene <christopher.isene@gmail.com>
-# Date: 2026-12-07-rev-203445
+# Date: 2026-12-14-rev-214954
 # Source: https://github.com/cisene/swish-123/text/swish-123-datasource.csv
 #
 # Legend: Swish-nummer, OrgNr, OrgNamn, Länk, Kategorier, Kommentar
@@ -1318,6 +1318,7 @@
 "1230484071","556891-2348","Stockholms Hundsportcentrum AB","https://stockholmshundsportcentrum.se/","hundsport",""
 "1230484170","862500-7706","Korpen Vänersborg","https://www.korpen.se/korpenvanersborg","idrottsförening,korpenförening",""
 "1230484501","858500-6425","Orust Ridklubb","https://www.orustridklubb.nu/","hästsport,ridklubb",""
+"1230484550","843000-9616","Helsingborgs Turnförening","https://www.turn.se/","gymnastikförening,idrottsförening",""
 "1230484758","252005-0721","Rommele Församling","https://www.svenskakyrkan.se/rommele","religion",""
 "1230484881","802004-6044","Föräldraföreningen Mot Narkotika Storstockholm, FMN","https://fmn-sthlm.se/","föräldraförening,godkänd gåvomottagare",""
 "1230484923","802452-8237","Djurskyddet Bill & Bull i Söderhamn","https://www.djurskyddet.se/billochbull/","djurskydd,intresseförening",""
@@ -1577,6 +1578,7 @@
 "1230578237","817601-0158","Friluftsfrämjandet Uppsala","https://www.friluftsframjandet.se/regioner/malardalen/lokalavdelningar/uppsala/","friluftsklubb,friluftsliv","Skridsko"
 "1230579458","812400-3412","Hanvikens SK","https://hanvikenssk.myclub.se/ishockey/thhteam06","ishockeyklubb",""
 "1230585752","802432-9891","Kamratföreningen Yngve Röd","https://www.yngverod.se/","intresseförening",""
+"1230585919","802478-2255","Stiftelsen Aktiv Skola","https://aktivskola.org/","intresseförening",""
 "1230586099","893202-7959","Sölvsved-Kall-Back Byalag","https://www.facebook.com/p/Skb-byalag-100064030899689/","byalag",""
 "1230586735","802533-6648","Yalla Jönköping","https://yallajonkoping.se/","intresseförening",""
 "1230587618","559434-7311","Eskilstuna Golf AB","https://eskilstunagk.se/","golfbana,golfklubb",""
@@ -4154,6 +4156,7 @@
 "1231544253","842000-8784","Rotary Hörby","https://horby.rotary2395.se/","rotaryklubb",""
 "1231544469","802445-6355","Svensk Förening för Lymfologi, SFL","https://lymfologi.se/","föreläsningar,patientförening,utbildning",""
 "1231544527","802521-3359","Ett hem för alla","https://www.facebook.com/etthemforalla","intresseförening",""
+"1231549922","802537-5638","Bildlärarnas Riksförening","https://bildlararnasriksforening.blog/","intresseförening,lärarförening",""
 "1231550078","875000-2993","IF Metall Örebro län","https://vvkhbg.se/","intresseförening","Volvo Verkstadsklubb i Hallsberg"
 "1231550086","893201-2126","Hotings Hembygdsförening","https://www.facebook.com/groups/1314822402057843/","hembygdsförening",""
 "1231550094","867800-5102","Floby VK","https://www.svenskalag.se/flobyvk","idrottsförening,volleybollklubb",""
@@ -5080,6 +5083,7 @@
 "1231896265","873202-2580","IF Kil","https://www.laget.se/IFKil/","fotbollsklubb,idrottsförening",""
 "1231896323","846003-2033","Sydkatten Förening","https://sydkatten.se/","kattklubb",""
 "1231896398","252001-2184","Norra Nöbbelövs Församling","https://www.svenskakyrkan.se/lund/nobbelov","religion","Kollekt"
+"1231896588","846001-1896","Bjerreds Gymnastikförening","https://www.bjerredsgf.se/","gymnastikförening,idrottsförening",""
 "1231896828","252000-6939","Angelstads Församling","https://www.svenskakyrkan.se/ljungby/angelstads-forsamling","religion",""
 "1231896851","878500-1622","Ungdomens Nykterhetsförbund, UNF","https://www.unf.se/","nykterhetsförbund",""
 "1231897362","875000-6481","Kristet Center Örebro","https://kristetcenter.se/","religion",""
@@ -12031,6 +12035,7 @@
 "1234618112","802453-1959","Lau Hembygdsförening","https://www.lau.se/","hembygdsförening",""
 "1234618468","817001-5344","Lagunda Hembygdsförening","https://www.hembygd.se/lagunda","hembygdsförening",""
 "1234620340","846003-9814","Hyllie Folkets Hus","https://hyllie.fh.se/","folketshus,intresseförening",""
+"1234621223","883202-4833","Sveriges Rödkulleförening","https://www.rodkullan.se/","avelsförening,djuruppfödning",""
 "1234621694","790829-XXXX","Kristofer Nordström","","lantbruk,närproducerat,rekoproducerat,äggpruducent",""
 "1234622197","802510-3493","Dalarnas Militära och Polisiära skytteförening","https://dala-mp.se/","insamling,skytteklubb,sportskytteklubb",""
 "1234622346","880416-XXXX","Rospiggorna / Terése Wahlgren","https://www.rospiggorna.se/","gårdsförsäljning,lantbruk,lokalproducerat,närproducerat,rekoproducerat",""

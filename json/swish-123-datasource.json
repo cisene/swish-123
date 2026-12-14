@@ -2,7 +2,7 @@
   "#meta": {
     "title": "Swish 123 Nummer",
     "author": "Christopher Isene <christopher.isene@gmail.com>",
-    "date": "2026-12-07-rev-203434",
+    "date": "2026-12-14-rev-214944",
     "source": "https://github.com/cisene/swish-123/json/swish-123-datasource.json"
   },
   "data": [
@@ -14341,6 +14341,17 @@
       "web": "https://www.orustridklubb.nu/"
     },
     {
+      "entry": 1230484550,
+      "orgName": "Helsingborgs Turnf\u00f6rening",
+      "orgNumber": "843000-9616",
+      "comment": null,
+      "categories": [
+        "gymnastikf\u00f6rening",
+        "idrottsf\u00f6rening"
+      ],
+      "web": "https://www.turn.se/"
+    },
+    {
       "entry": 1230484758,
       "orgName": "Rommele F\u00f6rsamling",
       "orgNumber": "252005-0721",
@@ -17174,6 +17185,16 @@
         "intressef\u00f6rening"
       ],
       "web": "https://www.yngverod.se/"
+    },
+    {
+      "entry": 1230585919,
+      "orgName": "Stiftelsen Aktiv Skola",
+      "orgNumber": "802478-2255",
+      "comment": null,
+      "categories": [
+        "intressef\u00f6rening"
+      ],
+      "web": "https://aktivskola.org/"
     },
     {
       "entry": 1230586099,
@@ -45504,6 +45525,17 @@
       "web": "https://www.facebook.com/etthemforalla"
     },
     {
+      "entry": 1231549922,
+      "orgName": "Bildl\u00e4rarnas Riksf\u00f6rening",
+      "orgNumber": "802537-5638",
+      "comment": null,
+      "categories": [
+        "intressef\u00f6rening",
+        "l\u00e4rarf\u00f6rening"
+      ],
+      "web": "https://bildlararnasriksforening.blog/"
+    },
+    {
       "entry": 1231550078,
       "orgName": "IF Metall \u00d6rebro l\u00e4n",
       "orgNumber": "875000-2993",
@@ -55637,6 +55669,17 @@
         "religion"
       ],
       "web": "https://www.svenskakyrkan.se/lund/nobbelov"
+    },
+    {
+      "entry": 1231896588,
+      "orgName": "Bjerreds Gymnastikf\u00f6rening",
+      "orgNumber": "846001-1896",
+      "comment": null,
+      "categories": [
+        "gymnastikf\u00f6rening",
+        "idrottsf\u00f6rening"
+      ],
+      "web": "https://www.bjerredsgf.se/"
     },
     {
       "entry": 1231896828,
@@ -132153,6 +132196,17 @@
         "intressef\u00f6rening"
       ],
       "web": "https://hyllie.fh.se/"
+    },
+    {
+      "entry": 1234621223,
+      "orgName": "Sveriges R\u00f6dkullef\u00f6rening",
+      "orgNumber": "883202-4833",
+      "comment": null,
+      "categories": [
+        "avelsf\u00f6rening",
+        "djuruppf\u00f6dning"
+      ],
+      "web": "https://www.rodkullan.se/"
     },
     {
       "entry": 1234621694,

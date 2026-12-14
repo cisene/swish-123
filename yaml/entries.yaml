@@ -12831,6 +12831,15 @@ entries:
   - ridklubb
   web: https://www.orustridklubb.nu/
 
+- entry: 1230484550
+  orgName: Helsingborgs Turnförening
+  orgNumber: 843000-9616
+  comment: null
+  categories:
+  - gymnastikförening
+  - idrottsförening
+  web: https://www.turn.se/
+
 - entry: 1230484758
   orgName: Rommele Församling
   orgNumber: 252005-0721
@@ -15920,6 +15929,14 @@ entries:
   categories:
   - intresseförening
   web: https://www.yngverod.se/
+
+- entry: 1230585919
+  orgName: Stiftelsen Aktiv Skola
+  orgNumber: 802478-2255
+  comment: null
+  categories:
+  - intresseförening
+  web: https://aktivskola.org/
 
 - entry: 1230586099
   orgName: Sölvsved-Kall-Back Byalag
@@ -32472,6 +32489,13 @@ entries:
   - idrottsförening
   web: https://www.svenskalag.se/noretskolanif
 
+- entry: 1231198753
+  orgName: null
+  orgNumber: null
+  comment: null
+  categories: null
+  web: null
+
 - entry: 1231199322
   orgName: Team Rynkeby
   orgNumber: 802534-5466
@@ -41162,6 +41186,15 @@ entries:
   categories:
   - intresseförening
   web: https://www.facebook.com/etthemforalla
+
+- entry: 1231549922
+  orgName: Bildlärarnas Riksförening
+  orgNumber: 802537-5638
+  comment: null
+  categories:
+  - intresseförening
+  - lärarförening
+  web: https://bildlararnasriksforening.blog/
 
 - entry: 1231550078
   orgName: IF Metall Örebro län
@@ -49856,6 +49889,15 @@ entries:
   categories:
   - religion
   web: https://www.svenskakyrkan.se/lund/nobbelov
+
+- entry: 1231896588
+  orgName: Bjerreds Gymnastikförening
+  orgNumber: 846001-1896
+  comment: null
+  categories:
+  - gymnastikförening
+  - idrottsförening
+  web: https://www.bjerredsgf.se/
 
 - entry: 1231896828
   orgName: Angelstads Församling
@@ -115993,6 +116035,15 @@ entries:
   comment: null
   categories: null
   web: null
+
+- entry: 1234621223
+  orgName: Sveriges Rödkulleförening
+  orgNumber: 883202-4833
+  comment: null
+  categories:
+  - avelsförening
+  - djuruppfödning
+  web: https://www.rodkullan.se/
 
 - entry: 1234621694
   orgName: Kristofer Nordström
