@@ -2,7 +2,7 @@
 <!--
 Title: Swish 123 Nummer
 Author: Christopher Isene <christopher.isene@gmail.com>
-Date: 2026-12-14-rev-221741
+Date: 2026-12-27-rev-210448
 Source: https://github.com/cisene/swish-123/xml/swish-123-datasource.xml
 -->
 <root>
@@ -5102,7 +5102,6 @@ Source: https://github.com/cisene/swish-123/xml/swish-123-datasource.xml
     <entry number="1231898899"><organization><number>802012-9022</number><name>Mansjouren i Stockholms län</name></organization><comment/><categories><category type="mansjour"/></categories><web>https://www.mansjouren.se/</web></entry>
     <entry number="1231898980"><organization><number>846000-8868</number><name>Limitless Malmö / KFUM Malmö</name></organization><comment/><categories><category type="brasiliansk jiu-jitsu"/><category type="idrottsförening"/><category type="kampsportsförening"/><category type="muaythaiklubb"/><category type="taekwondoklubb"/></categories><web>https://www.limitlessmalmo.se/</web></entry>
     <entry number="1231899509"><organization><number>252004-0912</number><name>Enånger-Njutångers Församling</name></organization><comment/><categories><category type="religion"/></categories><web>https://www.svenskakyrkan.se/enanger</web></entry>
-    <entry number="1231899616"><organization><number>813200-3487</number><name>Svenska Innebandyförbundet, IBF</name></organization><comment/><categories><category type="förbund"/><category type="idrottsförbund"/><category type="idrottsförening"/><category type="innebandyklubb"/></categories><web>https://innebandy.se/</web></entry>
     <entry number="1231899640"><organization><number>814800-8785</number><name>Väsby Hockey</name></organization><comment/><categories><category type="idrottsförening"/><category type="ishockeyklubb"/></categories><web>https://www.svenskalag.se/vasbyhockey</web></entry>
     <entry number="1231899798"><organization><number>252000-0858</number><name>Ytterjärna Församling</name></organization><comment>Kollekt</comment><categories><category type="religion"/></categories><web>https://www.svenskakyrkan.se/jarna-vardinge</web></entry>
     <entry number="1231899921"><organization><number>819001-3964</number><name>SPF Seniorerna Rosenkälla Nyköping</name></organization><comment/><categories><category type="pensionärsklubb"/></categories><web>https://www.spfseniorerna.se/distrikt/sormland/foreningslista/nykopingsforeningen/</web></entry>

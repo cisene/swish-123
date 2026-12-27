@@ -1,7 +1,7 @@
 #
 # Title: Swish 123 Nummer
 # Author: Christopher Isene <christopher.isene@gmail.com>
-# Date: 2026-12-14-rev-221732
+# Date: 2026-12-27-rev-210437
 # Source: https://github.com/cisene/swish-123/text/swish-123-datasource.tsv
 #
 # Legend: Swish-nummer, OrgNr, OrgNamn, Länk, Kategorier, Kommentar
@@ -5102,7 +5102,6 @@ entry	orgNumber	orgName	web	categories	comment
 1231898899	802012-9022	Mansjouren i Stockholms län	https://www.mansjouren.se/	mansjour	
 1231898980	846000-8868	Limitless Malmö / KFUM Malmö	https://www.limitlessmalmo.se/	brasiliansk jiu-jitsu,idrottsförening,kampsportsförening,muaythaiklubb,taekwondoklubb	
 1231899509	252004-0912	Enånger-Njutångers Församling	https://www.svenskakyrkan.se/enanger	religion	
-1231899616	813200-3487	Svenska Innebandyförbundet, IBF	https://innebandy.se/	förbund,idrottsförbund,idrottsförening,innebandyklubb	
 1231899640	814800-8785	Väsby Hockey	https://www.svenskalag.se/vasbyhockey	idrottsförening,ishockeyklubb	
 1231899798	252000-0858	Ytterjärna Församling	https://www.svenskakyrkan.se/jarna-vardinge	religion	Kollekt
 1231899921	819001-3964	SPF Seniorerna Rosenkälla Nyköping	https://www.spfseniorerna.se/distrikt/sormland/foreningslista/nykopingsforeningen/	pensionärsklubb	

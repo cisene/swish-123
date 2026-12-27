@@ -2,7 +2,7 @@
   "#meta": {
     "title": "Swish 123 Nummer",
     "author": "Christopher Isene <christopher.isene@gmail.com>",
-    "date": "2026-12-14-rev-221712",
+    "date": "2026-12-27-rev-210416",
     "source": "https://github.com/cisene/swish-123/json/swish-123-datasource.json"
   },
   "data": [
@@ -55875,19 +55875,6 @@
         "religion"
       ],
       "web": "https://www.svenskakyrkan.se/enanger"
-    },
-    {
-      "entry": 1231899616,
-      "orgName": "Svenska Innebandyf\u00f6rbundet, IBF",
-      "orgNumber": "813200-3487",
-      "comment": null,
-      "categories": [
-        "f\u00f6rbund",
-        "idrottsf\u00f6rbund",
-        "idrottsf\u00f6rening",
-        "innebandyklubb"
-      ],
-      "web": "https://innebandy.se/"
     },
     {
       "entry": 1231899640,
